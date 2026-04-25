@@ -1,0 +1,560 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+}
+
+/* HEADER */
+.header {
+    height: 55px;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+/* LEFT SECTION */
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left i.fa-facebook {
+    font-size: 32px;
+    color: #1877f2;
+}
+
+/* SEARCH BOX */
+.left input {
+    height: 40px;
+    width: 220px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    background: #f0f2f5;
+    padding: 0 15px;
+    outline: none;
+}
+
+/* CENTER ICONS */
+.front {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding-right: 70px;
+}
+
+.front i {
+    font-size: 22px;
+    color: #65676b;
+    cursor: pointer;
+    padding: 10px;
+    padding-right: 30px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.front i:hover {
+    background: #f0f2f5;
+    color: #1877f2;
+}
+
+/* RIGHT SECTION */
+.right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.right i {
+    font-size: 18px;
+    background: #e4e6eb;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.right img {
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+}
+
+.main> .left-section{
+    padding: 20px;
+}
+
+.main> .left-section> div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 53px;
+    /* background-color: red; */
+}
+
+.main> .left-section> div> i{
+    font-size: 25px;
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 100%;
+}
+
+.main> .left-section> div> img{
+   font-size: 28px;
+    background-color: whitesmoke;
+    border-radius: 100%;
+}
+
+.main> .left-section> div> p{
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(92, 90, 90);
+}
+
+.left-section> h4{
+    margin-top: 15px;
+    color: grey;
+}
+
+.left-section{
+    width: 25%;
+    flex-direction: column;
+}
+
+.left-section> .meta-ai> i {
+    color: rgb(160, 5, 160);
+}
+
+.left-section> .friends> i {
+    color: rgb(27, 145, 192);
+}
+
+.left-section> .pages> i {
+    color: orangered;
+}
+
+.left-section> .marketplace> i {
+    color: rgb(35, 35, 224);
+}
+
+.left-section> .Saved> i {
+    color: #e74f68;
+}
+
+.left-section> .memori> i {
+    color: rgb(173, 232, 255);
+}
+
+.left-section> .groups> i {
+    color: rgb(18, 118, 158);
+}
+
+.center-section{
+    width: 50%; 
+    margin: 20px 30px ;
+}
+
+.center-section> .label{
+    height: 60px;
+    padding: 20px;
+    gap: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.center-section> .label> img{
+    align-items: center;
+    border-radius: 50%;
+}
+
+.center-section> .label> input{
+    height: 40px;
+    width: 470px;
+    background:#f2f4f5;
+    border-radius: 20px;
+    padding: 20px;
+    border: none;
+    font-size: 16px;
+
+}
+
+.center-section> .label> i{
+    font-size: 25px;
+}
+
+.center-section> .card> div{
+    margin: 20px 5px;
+    border-radius: 10px;
+    height: 180px;
+    width: 180px;
+    background-color: yellow;
+    padding-left: 10px;
+    padding-top: 155px;
+}
+
+.card{
+    color: rgb(236, 236, 236);
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card> .box1{
+    background-image: url(https://i.insider.com/5fc8202150e71a001155892e?width=800&format=jpeg&auto=webp);
+    background-size: cover;
+}
+
+.card> .box2{
+  background-image: url(https://stanforddaily.com/wp-content/uploads/2017/01/6358946712935403202031547669_kaur.jpg);
+  background-size: cover;
+}
+
+.card> .box3{
+     background-image: url(https://cdn.pixabay.com/photo/2023/02/17/16/25/man-7796384_1280.jpg);
+  background-size: cover;
+}
+
+.card> .box4{
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStS3sFvXUg1llGvPYjBI2Z04sh9enKSRHiLg&s);
+  background-size: cover;
+}
+
+.card> .box5{
+     background-image: url(https://i.pinimg.com/736x/fd/da/69/fdda6998ef938c1b7ee509fe38ba7eba.jpg);
+  background-size: cover;
+}
+
+.pic{
+    height: 300px;
+}
+
+.head{
+    background-color: white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.head> img{
+    border-radius: 50%;
+}
+
+.head> p{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pic> .pic2{
+    height: 290px;
+    width: 100%;
+    background-image: url(https://robbreport.com/wp-content/uploads/2019/09/sian01.jpg?w=1000);
+    background-size: cover;
+}
+
+.wish{
+    padding: 20px;
+}
+
+.wish> h4{
+    font-size: 19px;
+    color: gray;
+}
+
+.last-line{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.last-line> i{
+    font-size: 23px;
+    color: rgb(19, 208, 241);
+}
+
+.last-line> p> span{
+    font-weight: 600;
+}
+
+.right-section{
+    width: 25%;
+}
+
+/* ===================== MEDIA QUERIES ===================== */
+
+/* Tablet (max 1024px) */
+@media (max-width: 1024px) {
+    .left input {
+        width: 160px;
+    }
+
+    .front {
+        gap: 15px;
+        padding-right: 10px;
+    }
+
+    .front i {
+        padding-right: 10px;
+    }
+
+    .left-section {
+        width: 28%;
+    }
+
+    .center-section {
+        width: 44%;
+        margin: 20px 15px;
+    }
+
+    .right-section {
+        width: 28%;
+    }
+
+    .center-section > .card > div {
+        height: 150px;
+        width: 120px;
+    }
+
+    .center-section > .label > input {
+        width: 100%;
+    }
+}
+
+/* Small Tablet (max 768px) */
+@media (max-width: 768px) {
+    /* Header */
+    .header {
+        padding: 0 12px;
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+
+    .left input {
+        width: 130px;
+        font-size: 14px;
+        height: 36px;
+    }
+
+    .front {
+        gap: 0;
+        padding-right: 0;
+    }
+
+    .front i {
+        font-size: 19px;
+        padding: 8px 12px;
+        padding-right: 12px;
+    }
+
+    .right i {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    /* Main layout */
+    .left-section {
+        display: none;
+    }
+
+    .right-section {
+        display: none;
+    }
+
+    .center-section {
+        width: 100%;
+        margin: 10px 0;
+        padding: 0 10px;
+    }
+
+    /* Post input box */
+    .center-section > .label {
+        padding: 12px;
+        gap: 10px;
+        border-radius: 8px;
+    }
+
+    .center-section > .label > input {
+        width: 100%;
+        font-size: 15px;
+        height: 38px;
+    }
+
+    .center-section > .label > i {
+        font-size: 22px;
+    }
+
+    /* Story Cards - horizontal scroll FB jaisa */
+    .card {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 8px;
+        padding-bottom: 8px;
+        scrollbar-width: none; /* Firefox */
+    }
+
+    .card::-webkit-scrollbar {
+        display: none; /* Chrome */
+    }
+
+    .center-section > .card > div {
+        flex: 0 0 auto;
+        height: 200px;
+        width: 110px;
+        margin: 0;
+        border-radius: 12px;
+        padding-left: 8px;
+        padding-top: 165px;
+        font-size: 13px;
+    }
+}
+
+/* Mobile (max 480px) */
+@media (max-width: 480px) {
+    /* Header - FB style mobile header */
+    .header {
+        padding: 0 8px;
+        height: 50px;
+    }
+
+    .left i.fa-facebook {
+        font-size: 36px;
+        color: #1877f2;
+    }
+
+    /* Search icon sirf dikhao, input hide */
+    .left input {
+        display: none;
+    }
+
+    .left i.fa-magnifying-glass {
+        font-size: 18px;
+        background: #e4e6eb;
+        padding: 10px;
+        border-radius: 50%;
+        color: #000;
+    }
+
+    /* Center nav icons */
+    .front {
+        gap: 0;
+        padding-right: 0;
+    }
+
+    .front i {
+        font-size: 18px;
+        padding: 6px 10px;
+        padding-right: 10px;
+    }
+
+    /* Right icons */
+    .right {
+        gap: 6px;
+    }
+
+    .right i {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .right img {
+        height: 30px;
+        width: 30px;
+    }
+
+    /* Center section */
+    .center-section {
+        width: 100%;
+        margin: 8px 0;
+        padding: 0 8px;
+    }
+
+    /* Post input */
+    .center-section > .label {
+        padding: 10px;
+        gap: 8px;
+        height: auto;
+    }
+
+    .center-section > .label > input {
+        font-size: 14px;
+        height: 36px;
+        padding: 10px;
+    }
+
+    .center-section > .label > i {
+        font-size: 20px;
+    }
+
+    /* Story Cards */
+    .card {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 6px;
+        padding-bottom: 6px;
+        scrollbar-width: none;
+    }
+
+    .card::-webkit-scrollbar {
+        display: none;
+    }
+
+    .center-section > .card > div {
+        flex: 0 0 auto;
+        height: 185px;
+        width: 100px;
+        margin: 8px 0;
+        border-radius: 12px;
+        padding-left: 6px;
+        padding-top: 150px;
+        font-size: 12px;
+    }
+
+    /* Post card */
+    .pic {
+        height: auto;
+        margin-top: 8px;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .head {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .head > p {
+        font-size: 14px;
+    }
+
+    .pic > .pic2 {
+        height: 220px;
+    }
+}

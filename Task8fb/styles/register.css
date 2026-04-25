@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    /* border: 1px solid black; */
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;    
+}
+
+.header > img{
+    height: 35px;
+    width: 60px;
+}
+
+.header > h2 {
+    margin-bottom: 5px;
+}
+
+.header > p{
+    font-size: 16px;
+}
+
+.input-names {
+    width: 100%;
+    /* background: #000; */
+    margin-top: 20px;
+}
+
+.input-names > p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.input-fields {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+
+}
+
+.input-fields >  input{
+    height: 60px;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid gainsboro; 
+    font-size: 16px;
+    padding: 15px;
+    font-size: 18px;
+
+}
+
+.input-fields >  input:focus{
+    outline: none;
+}
+
+#para {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.dob-section{
+    margin-top: 20px;
+}
+
+.dob-section> label {
+     font-size: 18px;
+    font-weight: 500;
+}
+
+.info-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 18px;
+    height: 18px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1.8px solid black;
+    margin-left: 5px;
+    margin-bottom: 3px;
+}
+
+.dob-fields{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.dob-fields> select{
+    height: 60px;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid gainsboro; 
+    font-size: 16px;
+    padding: 15px;
+    font-size: 18px;
+    color: gray;
+}
+
+.gender{
+     margin-top: 20px;
+}
+
+.gender> label{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.gender-input{
+    margin-top: 10px;
+}
+
+.gender-input> select{
+    height: 60px;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid gainsboro; 
+    font-size: 16px;
+    padding: 15px;
+    font-size: 18px;
+    color: gray;
+}
+
+.mobile{
+    margin-top: 20px;
+}
+
+.mobile> p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.mobile-input{
+    margin-top: 10px;
+}
+
+.mobile-input> input{
+    height: 60px;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid gainsboro; 
+    font-size: 16px;
+    padding: 15px;
+    font-size: 18px;
+    color: gray;
+}
+
+#para2{
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+#para2> a{
+    font-weight: bold;
+    color: rgb(0, 100, 224);
+}
+
+.password{
+  margin-top: 20px;
+}
+
+.password> p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.password-input{
+    margin-top: 10px;
+}
+
+.password-input> input{
+    height: 60px;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid gainsboro; 
+    font-size: 16px;
+    padding: 15px;
+    font-size: 18px;
+    color: gray;
+}
+
+
+.paras1{
+    margin-top: 30px;
+    font-size: 15.4px;
+}
+
+.paras1> p> a{
+    color: rgb(0, 100, 224);
+    font-weight: 600;
+}
+
+.paras2{
+    margin-top: 10px;
+    font-size: 15.4px;
+}
+
+.paras2> p> a{
+    color: rgb(0, 100, 224);
+    font-weight: 600;
+}
+
+.paras3{
+    margin-top: 10px;
+    font-size: 15.4px;
+}
+
+.paras3> p> a{
+    color: rgb(0, 100, 224);
+    font-weight: 600;
+}
+
+.button{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.button> button{
+    height: 40px;
+    width: 100%;
+    background: rgb(0, 100, 224);
+    color: rgb(213, 232, 238);
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+}
+
+.account-btn{
+    margin-top: 10px;
+    text-align: center;
+}
+
+.account-btn> a> button{
+    height: 40px;
+    width: 100%;
+    background: white;
+    color: rgb(41, 38, 38);
+    font-size: 15px;
+    font-weight: 550;
+    border-radius: 30px;
+    padding: 10px;
+    border: 1px solid gainsboro;    
+}
+
+#btn:hover{
+    background: #9e9d9d33;
+}
